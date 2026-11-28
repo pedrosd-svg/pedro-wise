@@ -1,26 +1,18 @@
 {
-  "name": "Juan TV Nuevo (Actualizado 03/11/2026)",
-  "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/Xioami_juan_carrasco.w3u",
+  "name": "TV Juan2 (Actualizado 29/11/2026)",
+  "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/pedrotvjuan.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
   "version": "1.0.0",
-  "updated": "2026-11-03T00:00:00Z",
-  "info": "BY PEDRO • Última actualización: 05-10-2026",
+  "updated": "2026-11-29T00:00:00Z",
+  "info": "BY PEDRO • Última actualización: 02-11-2025",
   "groups": [
-    
     {
       "name": "TV",
       "image": "https://bimar.byethost31.com/ico_tv.png",
-      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/tvjuan1.w3u",
+      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_1.m3u",
       "info": "BY PEDRO"
     },
-
-{
-      "name": "PELICULAS",
-      "image": "https://bimar.byethost31.com/ico_pelis.png",
-      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/peliculas_octubre26.m3u",
-      "info": "BY PEDRO"
-    },    
 {
       "name": "PELICULAS INTERNET",
       "image": "https://bimar.byethost31.com/ico_pelis.png",
@@ -33,6 +25,6 @@
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/juan_xxx.m3u",
       "info": "BY PEDRO"
     }
-     
+   
   ]
 }
