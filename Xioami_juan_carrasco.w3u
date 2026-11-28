@@ -1,13 +1,22 @@
 {
-  "name": "TV Juan2 (Actualizado 29/11/2026)",
+  "name": "TV Juan2 (Actualizado 30/11/2026)",
   "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/pedrotvjuan.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
   "version": "1.0.0",
-  "updated": "2026-11-29T00:00:00Z",
-  "info": "BY PEDRO • Última actualización: 02-11-2025",
+  "updated": "2026-11-30T00:00:00Z",
+  "info": "BY PEDRO • Última actualización: 30-11-2026",
   "groups": [
-    {
+    
+
+{
+      "name": "TV provisional",
+      "image": "https://bimar.byethost31.com/ico_tv.png",
+      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_juan.m3u",
+      "info": "BY PEDRO"
+    },
+
+{
       "name": "TV",
       "image": "https://bimar.byethost31.com/ico_tv.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_1.m3u",
