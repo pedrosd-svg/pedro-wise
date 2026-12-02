@@ -9,14 +9,14 @@
   "groups": [
 
  {
-      "name": "Diciembre 1",
+      "name": "BUENO 1",
       "image": "https://bimar.byethost31.com/logo3.png",
-      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_1.m3u",
+      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_4.m3u",
       "info": "m3u",
       "type": "m3u"
     },
 {
-      "name": "Diciembre 2",
+      "name": "BUENO 2",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_2.m3u",
       "info": "m3u",
