@@ -3,14 +3,14 @@
   "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/pedrotvjuan.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
-  "version": "1.0.1",
-  "updated": "2026-12-09T23:15:10Z",
+  "version": "1.0.2",
+  "updated": "2026-12-09T23:37:08Z",
   "info": "BY PEDRO • Última actualización: 02-11-2025",
   "groups": [
     {
       "name": "TV",
       "image": "https://bimar.byethost31.com/ico_tv.png",
-      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_2.m3u",
+      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/Novi_1_ordenado.m3u",
       "info": "BY PEDRO"
     },
     {
