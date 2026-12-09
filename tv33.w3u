@@ -1,74 +1,67 @@
 {
-  "name": "Pedro TV (Actualizado 25/11/2026)",
+  "name": "Pedro TV (Actualizado 09/12/2026)",
   "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/tv33.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
-  "version": "1.0.0",
-  "updated": "2026-11-25T00:00:00Z",
+  "version": "1.0.1",
+  "updated": "2026-12-09T19:32:05Z",
   "info": "BY PEDRO • Última actualización: 29-08-2026",
   "groups": [
-
- {
+    {
       "name": "BUENO 1",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_4.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-{
+    {
       "name": "BUENO 2",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_2.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-{
+    {
       "name": "Diciembre 3",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_3.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-{
+    {
       "name": "Diciembre 4",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_4.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-{
+    {
       "name": "Diciembre 1",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/novi_05_12_26_COMPLETO_EDITADO.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-
-{
+    {
       "name": "Novie 1",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/Novi_1_ordenado.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-
-{
+    {
       "name": "Novie 2",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/Novi_2_ordenado.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-
-{
+    {
       "name": "Novie 3",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/Novi_3_ordenado.m3u",
       "info": "m3u",
       "type": "m3u"
     }
-
-
-
   ]
 }
