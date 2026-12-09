@@ -1,61 +1,46 @@
 {
-  "name": "Pedro TV (Actualizado 20/10/2026)",
-  "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/tv33.w3u",
+  "name": "Pedro TV (Actualizado 09/12/2026)",
+  "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/2026.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
-  "version": "1.0.0",
-  "updated": "2026-10-20T00:00:00Z",
+  "version": "1.0.1",
+  "updated": "2026-12-09T19:31:44Z",
   "info": "BY PEDRO • Última actualización: 15-09-2026",
   "groups": [
-
-{
+    {
       "name": "PELIS Y SERIES",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/pelis_series.m3u",
       "info": "BY PEDRO",
       "type": "m3u"
     },
-{
+    {
       "name": "ILIMITADA",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/ILIMITADA.m3u",
       "info": "BY PEDRO",
       "type": "m3u"
     },
-
-{
-      "name": "spain_1_europa",
+    {
+      "name": "DICIEMBRE 1",
       "image": "https://bimar.byethost31.com/logo3.png",
-      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/spain_1_europa.m3u",
+      "url": "http://premium.simott.xyz/get.php?username=koudaytek101&password=A1246B846667&type=m3u",
       "info": "BY PEDRO",
       "type": "m3u"
     },
-
     {
-      "name": "spain_2_europa",
+      "name": "DICIEMBRE 2",
       "image": "https://bimar.byethost31.com/logo3.png",
-      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/spain_2_europa.m3u",
+      "url": "http://vca.easy747.com/get.php?username=320143F1568F7&password=OiA8fhiwbv&type=m3u&output=ts",
       "info": "BY PEDRO",
       "type": "m3u"
     },
-
     {
-      "name": "spain_3_europa",
+      "name": "DICIEMBRE 3",
       "image": "https://bimar.byethost31.com/logo3.png",
-      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/spain_3_europa.m3u",
-      "info": "BY PEDRO",
-      "type": "m3u"
-    },
-
-    {
-      "name": "spain_4_COMPLETO",
-      "image": "https://bimar.byethost31.com/logo3.png",
-      "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/spain_4_COMPLETO.m3u",
+      "url": "http://multidominio1.algerott.net/get.php?username=XCC54G4&password=146PKHC&type=m3u_plus",
       "info": "BY PEDRO",
       "type": "m3u"
     }
-
-  
-
   ]
 }
