@@ -1,46 +1,40 @@
 {
-  "name": "Pedro TV 2027 (Actualizado 27/11/2026)",
+  "name": "Pedro TV 2027 (Actualizado 14/12/2026)",
   "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/tv.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
-  "version": "1.0.0",
-  "updated": "2026-11-27T00:00:00Z",
+  "version": "1.0.1",
+  "updated": "2026-12-14T09:29:59Z",
   "info": "BY PEDRO • Última actualización: 29-08-2026",
   "groups": [
-    
-{
+    {
       "name": "PELICULAS",
       "image": "https://bimar.byethost31.com/ico_pelis33.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/peliculas_completas.m3u",
       "info": "BY PEDRO",
       "type": "m3u"
     },
-
-
-     {
+    {
       "name": "TV CARRASCO",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_3.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-
-{
+    {
       "name": "TV CARRASCO PADRE",
       "image": "https://bimar.byethost31.com/logo3.png",
-      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_3.m3u",
+      "url": "https://raspberry.pedrotv.es/listas/DICIEMBRE_2.m3u",
       "info": "m3u",
       "type": "m3u"
     },
-
-{
+    {
       "name": "spain_1_europa",
       "image": "https://bimar.byethost31.com/logo3.png",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/spain_1_europa.m3u",
       "info": "BY PEDRO",
       "type": "m3u"
     },
-
     {
       "name": "spain_2_europa",
       "image": "https://bimar.byethost31.com/logo3.png",
@@ -48,7 +42,6 @@
       "info": "BY PEDRO",
       "type": "m3u"
     },
-
     {
       "name": "spain_3_europa",
       "image": "https://bimar.byethost31.com/logo3.png",
@@ -56,23 +49,5 @@
       "info": "BY PEDRO",
       "type": "m3u"
     }
-
-    
   ]
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
