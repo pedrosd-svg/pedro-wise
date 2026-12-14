@@ -1,21 +1,19 @@
 {
-  "name": "Carrasco TV (Actualizado 27/11/2026)",
+  "name": "Carrasco TV (Actualizado 14/12/2026)",
   "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/pedrotv.w3u",
   "image": "https://images3.alphacoders.com/595/595865.jpg",
   "author": "by Pedro",
-  "version": "1.0.0",
-  "updated": "2026-11-27T00:00:00Z",
+  "version": "1.0.1",
+  "updated": "2026-12-14T09:30:16Z",
   "info": "BY PEDRO • Última actualización: 21-08-2026",
   "groups": [
-
-{
+    {
       "name": "PELIS chuky",
       "image": "https://i.imgur.com/rnGjRi9.jpeg",
       "url": "https://raw.githubusercontent.com/Chukymlapla/Cinexin/refs/heads/main/Cinexin",
       "info": "BY PEDRO"
     },
-
- {
+    {
       "name": "INTERCOMARCAL TV",
       "image": "https://pbs.twimg.com/profile_images/915878112105201664/XeuTC0XU_400x400.jpg",
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/interco.m3u",
@@ -33,21 +31,5 @@
       "url": "https://raw.githubusercontent.com/pedrosd-svg/pedro-wise/refs/heads/main/tv.w3u",
       "info": "BY PEDRO"
     }
-    
   ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
